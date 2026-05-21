@@ -1,0 +1,83 @@
+model NavegacionAerea
+
+class Avion 
+attributes 
+    identificador : Integer
+    nombre : String 
+end 
+
+class Modelo 
+attributes
+    nombre : String 
+    asientos : Integer 
+end
+
+class Compagnia 
+end 
+
+association Materializacion between 
+    Avion [1] role avion 
+    Modelo [1] role modelo 
+end
+
+
+association Propiedad between 
+    Compagnia [1] role propietario 
+    Avion [*] role aviones 
+end 
+
+class Destino
+attributes
+    codigo : String 
+end 
+
+association Operacion between 
+    Compagnia [1] role operador 
+    Destino [*] role destinos 
+end 
+
+class Aeropuerto
+attributes
+    nombre : String 
+    codigo : String
+    ciudad : String
+end 
+
+associationclass Etapa between
+    Aeropuerto [*] role origen 
+    Aeropuerto [*] role destino 
+attributes
+    salidaprevista : Integer
+    llegadaprevista : Integer 
+end
+
+composition Recorrido between
+    Destino [*] role destinos 
+    Etapa [*] role etapas 
+end 
+
+class Vuelo
+attributes
+    hora : Integer 
+end
+
+association Ubicacion between 
+    Vuelo [*] role vuelos 
+    Destino [1] role destino 
+end 
+
+class Trayecto 
+attributes
+    salida : Integer 
+    llegada : Integer
+end
+
+association Transporte between 
+    Avion [1] role avion 
+    Trayecto [*] role trayectos 
+end 
+
+association Ocurrencia between 
+    Etapa [1] role etapa 
+    Trayecto [*] role trayectos 
+end

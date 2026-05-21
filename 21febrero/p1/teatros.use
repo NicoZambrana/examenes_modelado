@@ -1,0 +1,96 @@
+model Teatros
+
+enum Sesion {tarde, noche}
+
+class Obra
+attributes 
+    titulo : String
+end
+
+class Teatro
+operations 
+    obras(): Set(Obra) = self.representaciones.obra->asSet()
+    pre: self.representaciones->notEmpty()
+    obrasTemp(temp : Temporada) : Set(Obra) = self.representaciones->select(r | r.temporada = temp).obra->asSet()
+    pre: self.representaciones->notEmpty()
+end
+
+class Representacion
+attributes
+    dia : Integer init: 1
+    sesion : Sesion
+end 
+
+class Temporada
+end
+
+class Personaje
+end
+
+abstract class Persona 
+end
+
+class Autor < Persona 
+end 
+
+class Actor < Persona 
+end
+
+class Papel 
+end
+
+composition Reparto between
+    Obra [1] role obra 
+    Personaje [*] role personajes 
+end
+
+association Autoria between
+    Autor [1] role autor 
+    Obra [*] role obras 
+end
+
+association ObraRepresentacion between 
+    Obra [1] role obra 
+    Representacion [*] role representaciones
+end 
+
+association TeatroRepresentacion between
+    Teatro [1] role teatro 
+    Representacion [*] role representaciones 
+end
+
+association TemporadaRepresentacion between 
+    Temporada [1] role temporada 
+    Representacion [*] role representaciones
+end
+
+association PersonajePapel between
+    Personaje [1] role personaje 
+    Papel [1] role papeles 
+end 
+
+association ActorPapel between
+    Actor [1] role actor 
+    Papel [*] role papeles 
+end 
+
+association RepresentacionPapel between 
+    Representacion [1] role representacion 
+    Papel [*] role papel 
+end
+
+constraints 
+context Representacion inv DiaValido:
+    self.dia > 0 and self.dia <= 31
+
+context Actor inv RepresentacionesEnMismoDiaConSesionesDiferentes:
+    self.papeles.representacion->asSet()->size()>=2 implies self.papeles.representacion->forAll(r1, r2 | (r1.dia = r2.dia and r1<>r2) implies r1.sesion <> r2.sesion)
+
+context Actor inv UnicaObraPorTemporada:
+    self.papeles.representacion->asSet().temporada->asSet().representaciones->select(r | r.papel.actor->includes(self))->asSet().obra->asSet()->size() <= 1
+
+context Representacion inv TodosPapelesSonPersonajesDeLaObra:
+    self.papel.personaje->asSet()->forAll(p | self.obra.personajes->includes(p))
+
+context Temporada inv RepresentacionDeMismaObraDiasDistintos:
+    self.representaciones->forAll(r1, r2 | (r1 <> r2 and r1.obra = r2.obra) implies r1.dia <> r2.dia)

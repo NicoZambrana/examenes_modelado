@@ -1,0 +1,90 @@
+model Universidades
+
+class Asignatura
+attributes
+    creditos : Integer
+end
+
+class Curso
+attributes
+    anio : Integer
+end
+
+abstract class Titulacion
+attributes
+    nombre : String
+end
+
+class Universidad
+attributes
+    nombre : String
+end
+
+class Grado < Titulacion
+end
+
+class Master < Titulacion
+end
+
+class Persona 
+end
+
+class Titulo
+attributes
+    nombretitulo : String derive: self.titulacion.nombre
+    nombreuniversidad : String derive: self.titulacion.universidad.nombre
+end
+
+aggregation PlanDeEstudios between 
+    Titulacion [*] role titulaciones
+    Asignatura [*] role asignaturas
+end
+
+associationclass Imparticion between
+    Asignatura [*] role asignaturas
+    Curso [*] role cursos
+end
+
+associationclass Matricula between
+    Persona [*] role alumnos
+    Imparticion [*] role asignaturasmatricula
+    attributes
+        calificacion : Integer
+        aprobada : Boolean derive: self.calificacion >= 5
+end
+
+association Docencia between
+    Persona [1] role profesor
+    Imparticion [*] role asignaturasdocencia
+end
+
+association Oferta between
+    Universidad [1] role universidad
+    Titulacion [*] role titulaciones
+end
+
+association Certficado between
+    Titulacion [1] role titulacion 
+    Titulo [*] role titulos 
+end
+
+association Otorgado between
+    Persona [1] role persona
+    Titulo [*] role titulos
+end
+
+association Finalizacion between 
+    Curso [1] role curso
+    Titulo [*] role titulos 
+end
+
+constraints
+
+context Persona inv NoMas4AsignaturasDocenciaPorCurso:
+    self.asignaturasdocencia.cursos->asSet()->forAll(c : Curso | c.imparticion->select(i : Imparticion | i.profesor=self)->asSet()->size()<5)
+
+context Matricula inv MargenNotas0Al10:
+    self.calificacion >= 0 and self.calificacion <= 10
+
+context Persona inv NoMas3MatriculasPorAsignatura:
+    self.asignaturasmatricula.asignaturas->asSet()->forAll(a : Asignatura | a.imparticion->select(i : Imparticion | i.alumnos->includes(self))->size()<4)

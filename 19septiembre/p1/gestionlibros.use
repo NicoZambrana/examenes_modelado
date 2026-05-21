@@ -1,0 +1,127 @@
+model GestionLibros
+
+enum Tipo {bolsillo, tapa_dura, lujo}
+ 
+class Libro 
+attributes 
+    titulo : String
+    superventas : Boolean derive = self.ediciones->collect(ejemplares)->size() > 10000
+end 
+
+class Autor
+attributes 
+    nombre : String 
+    nacimiento : Integer 
+    fallecimiento : Integer 
+end 
+
+association Autoria between 
+    Autor [1..*] role autores 
+    Libro [*] role libros 
+end 
+
+class Edicion
+attributes
+    tipo : Tipo
+    paginas : Integer 
+    publicacion : Integer 
+    idioma : String 
+end 
+
+association Materializacion between
+    Libro [1] role libro 
+    Edicion [*] role ediciones 
+end 
+
+association Originalidad between
+    Libro [0..1] role librooriginal
+    Edicion [0..1] role original 
+end
+
+association Publicacion between 
+    Editorial [1] role editorial 
+    Edicion [*] role ediciones 
+end 
+
+association Ilustracion between 
+    Particular [0..*] role ilustradores 
+    Edicion [*] role ilustraciones
+end 
+
+association Traduccion between 
+    Particular [0..*] role traductores 
+    Edicion [*] role traducciones
+end 
+
+abstract class Prestamista
+operations
+    prestarEjemplar(e : Ejemplar, b : Biblioteca)
+    begin
+        declare p : Prestamo;
+        p := new Prestamo;
+        insert (p, e) into PrestamoEjemplar;
+        insert (p, b) into PrestamoBiblioteca;
+        insert (p, self) into PrestamoPrestamista; 
+    end
+    pre ejemplarLibre: Prestamo.allInstances->forAll(p | p.ejemplar<>e)
+    pre ejemplarEnBiblioteca: b.ejemplares->includes(e)
+    pre noPrestarASiMismo: self <> b
+end 
+
+class Ejemplar 
+end 
+
+association Ejemplaridad between 
+    Ejemplar [*] role ejemplares 
+    Edicion [1] role edicion 
+end 
+
+association Propiedad between
+    Ejemplar [*] role ejemplares 
+    Propietario [1] role propietario 
+end
+
+abstract class Propietario
+end 
+
+class Editorial < Propietario
+end 
+
+class Particular < Propietario, Prestamista 
+end 
+
+class Biblioteca < Propietario, Prestamista 
+end 
+
+class Tienda < Propietario
+end 
+
+class Prestamo 
+end 
+
+association PrestamoEjemplar between 
+    Prestamo [0..1] role prestamos 
+    Ejemplar [1] role ejemplar 
+end 
+
+association PrestamoBiblioteca between
+    Prestamo [*] role prestamosRealizados 
+    Biblioteca [1] role biblioteca 
+end 
+
+association PrestamoPrestamista  between
+    Prestamo [*] role prestamosObtenidos 
+    Prestamista [1] role prestamista 
+end 
+
+constraints 
+context Edicion inv PaginasPositivas: 
+    self.paginas > 0
+context Autor inv NacimientoPositivo: 
+    self.nacimiento >= 0
+context Autor inv FallecerDespuesDeNacer: 
+    self.fallecimiento <> null implies self.fallecimiento >= self.nacimiento
+context Autor inv EscribirDespuesDeNacer: 
+    self.libros.ediciones->forAll(e | e.publicacion >= self.nacimiento)
+context Libro inv OriginalPrimero: 
+    self.ediciones->notEmpty() implies self.ediciones->forAll(e | e.publicacion >= self.original.publicacion)

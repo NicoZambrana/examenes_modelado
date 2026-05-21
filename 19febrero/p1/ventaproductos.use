@@ -1,0 +1,121 @@
+model nozamA
+
+class Producto 
+attributes
+    precio : Real
+end
+
+class Cliente
+attributes
+    codigopostal : String
+operations 
+    hacerPedido(n : Integer, p : Producto)
+    begin
+        declare pedido : Pedido, a:Albaran;
+        pedido := self.empresa.procesarPedido(n, p, self);
+        if pedido <> null then
+            insert(pedido, self) into Compra;
+            a := new Albaran;
+            insert(a, pedido) into Coste;
+            self.transporte.enviarPedido(pedido,self)
+        end;          
+    end
+end
+
+class Pedido 
+end
+
+class Transporte
+operations 
+    enviarPedido(p : Pedido, c : Cliente)
+    begin
+        for a in p.articulos do 
+            insert(c, a) into Propiedad;
+        end;
+    end 
+end
+
+class Empresa
+operations 
+    procesarPedido(n : Integer, p : Producto, c : Cliente) : Pedido 
+    begin
+    declare pedido : Pedido, s : Sequence(Articulo);
+        if (self.articulos->select(a | a.producto = p)->size()< n)
+            then result := null;
+        else 
+        pedido := new Pedido;
+        s := self.articulos->select(a | a.producto = p)->asSequence();
+        for i in Set{1..n} do
+            delete(self, s->first()) from Stock;
+            insert(pedido, s->first()) into Contenido;
+            s:=s->excluding(s->first())
+        end;
+        result := pedido;
+        end
+    end 
+end 
+
+class Articulo
+attributes 
+    numeroSerie : String
+end 
+
+class Albaran 
+attributes 
+    costeTotal : Real derive = if self.pedido.articulos->size() > 10 then self.pedido.articulos->size()*self.pedido.articulos.producto->asSequence()->first().precio*0.9 else self.pedido.articulos->size()*self.pedido.articulos.producto->asSequence()->first().precio endif
+end
+
+association Materializacion between 
+    Producto [1] role producto 
+    Articulo [0..*] role articulos 
+end 
+
+association Catalogo between 
+    Producto [*] role productos 
+    Empresa [1] role empresas 
+end
+
+association Stock between 
+    Empresa [0..1] role empresa 
+    Articulo [*] role articulos 
+end
+
+association Clientela between 
+    Cliente [*] role clientes 
+    Empresa [1] role empresa 
+end 
+
+composition Contenido between 
+    Pedido [0..1] role pedido 
+    Articulo [1..*] role articulos 
+end 
+
+association Propiedad between 
+    Cliente [0..1] role propietario 
+    Articulo [*] role propiedades 
+end 
+
+association Compra between 
+    Pedido [*] role pedidos 
+    Cliente [1] role cliente 
+end 
+
+association Envio between 
+    Cliente [*] role clientes 
+    Transporte [1] role transporte 
+end
+
+association Coste between 
+    Albaran [1] role albaran 
+    Pedido [1] role pedido 
+end
+
+constraints 
+context Articulo inv NumeroSerieUnico: 
+    Articulo.allInstances().isUnique(numeroSerie)
+
+context Pedido inv TodosArticulosMismoProducto: 
+    self.articulos->forAll(a1, a2 | a1.producto = a2.producto)
+
+context Cliente inv Max30ArticulosPorProducto: 
+    self.propiedades.producto->asSet()->forAll(p | p.articulos->select(a | a.propietario = self)->size()<=30)

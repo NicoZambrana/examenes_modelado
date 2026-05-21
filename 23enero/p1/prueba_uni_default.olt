@@ -1,0 +1,2087 @@
+<?xml version="1.0" encoding="windows-1252"?><diagram_Layout version="13">
+    <diagramOptions>
+        <autolayout>false</autolayout>
+        <antialiasing>false</antialiasing>
+        <showassocnames>false</showassocnames>
+        <showattributes>true</showattributes>
+        <showmultiplicities>false</showmultiplicities>
+        <showoperations>false</showoperations>
+        <showrolenames>true</showrolenames>
+        <showgrid>false</showgrid>
+        <ShowStates>false</ShowStates>
+    </diagramOptions>
+    <node id="Persona1" sizeCalculated="true" type="Object">
+        <name>Persona1</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyFixed">
+            <x>766.3446187451751</x>
+            <y>523.7004048716524</y>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Imparticion7" sizeCalculated="true" type="Object">
+        <name>Imparticion7</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToCorner">
+            <userOffsetX>-48.0</userOffsetX>
+            <userOffsetY>54.0</userOffsetY>
+            <basisDeltaX>ABSOLUTE</basisDeltaX>
+            <deltaX>0.0</deltaX>
+            <maxDeltaX>1.7976931348623157E308</maxDeltaX>
+            <basisDeltaY>ABSOLUTE</basisDeltaY>
+            <deltaY>-54.0</deltaY>
+            <maxDeltaY>1.7976931348623157E308</maxDeltaY>
+            <corner>NORTH</corner>
+            <relativeNodeId>Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::-1</relativeNodeId>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Persona2" sizeCalculated="true" type="Object">
+        <name>Persona2</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyFixed">
+            <x>370.6883956356266</x>
+            <y>515.6191272990761</y>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Asignatura5" sizeCalculated="true" type="Object">
+        <name>Asignatura5</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyFixed">
+            <x>75.83167596477358</x>
+            <y>400.12602133589985</y>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Asignatura3" sizeCalculated="true" type="Object">
+        <name>Asignatura3</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyFixed">
+            <x>473.9150199520194</x>
+            <y>138.26774908795687</y>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Asignatura4" sizeCalculated="true" type="Object">
+        <name>Asignatura4</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyFixed">
+            <x>375.84739439860357</x>
+            <y>195.7582269457082</y>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Grado1" sizeCalculated="true" type="Object">
+        <name>Grado1</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyFixed">
+            <x>178.70826547314084</x>
+            <y>27.127099563075745</y>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Curso2" sizeCalculated="true" type="Object">
+        <name>Curso2</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyFixed">
+            <x>937.9738104788539</x>
+            <y>406.71606070803125</y>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Universidad1" sizeCalculated="true" type="Object">
+        <name>Universidad1</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyFixed">
+            <x>1.7907997799737245</x>
+            <y>26.757821803170124</y>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Curso1" sizeCalculated="true" type="Object">
+        <name>Curso1</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyFixed">
+            <x>914.6634586666846</x>
+            <y>294.6203392737262</y>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Asignatura1" sizeCalculated="true" type="Object">
+        <name>Asignatura1</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyFixed">
+            <x>190.16792064724018</x>
+            <y>308.33544693519934</y>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Asignatura2" sizeCalculated="true" type="Object">
+        <name>Asignatura2</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyFixed">
+            <x>273.2145199716781</x>
+            <y>249.6057489846271</y>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Imparticion2" sizeCalculated="true" type="Object">
+        <name>Imparticion2</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToCorner">
+            <userOffsetX>0.0</userOffsetX>
+            <userOffsetY>0.0</userOffsetY>
+            <basisDeltaX>ABSOLUTE</basisDeltaX>
+            <deltaX>0.0</deltaX>
+            <maxDeltaX>1.7976931348623157E308</maxDeltaX>
+            <basisDeltaY>ABSOLUTE</basisDeltaY>
+            <deltaY>-54.0</deltaY>
+            <maxDeltaY>1.7976931348623157E308</maxDeltaY>
+            <corner>NORTH</corner>
+            <relativeNodeId>Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::-1</relativeNodeId>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Imparticion1" sizeCalculated="true" type="Object">
+        <name>Imparticion1</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToCorner">
+            <userOffsetX>0.0</userOffsetX>
+            <userOffsetY>0.0</userOffsetY>
+            <basisDeltaX>ABSOLUTE</basisDeltaX>
+            <deltaX>0.0</deltaX>
+            <maxDeltaX>1.7976931348623157E308</maxDeltaX>
+            <basisDeltaY>ABSOLUTE</basisDeltaY>
+            <deltaY>-54.0</deltaY>
+            <maxDeltaY>1.7976931348623157E308</maxDeltaY>
+            <corner>NORTH</corner>
+            <relativeNodeId>Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::-1</relativeNodeId>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Imparticion3" sizeCalculated="true" type="Object">
+        <name>Imparticion3</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToCorner">
+            <userOffsetX>0.0</userOffsetX>
+            <userOffsetY>0.0</userOffsetY>
+            <basisDeltaX>ABSOLUTE</basisDeltaX>
+            <deltaX>0.0</deltaX>
+            <maxDeltaX>1.7976931348623157E308</maxDeltaX>
+            <basisDeltaY>ABSOLUTE</basisDeltaY>
+            <deltaY>-54.0</deltaY>
+            <maxDeltaY>1.7976931348623157E308</maxDeltaY>
+            <corner>NORTH</corner>
+            <relativeNodeId>Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::-1</relativeNodeId>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Imparticion6" sizeCalculated="true" type="Object">
+        <name>Imparticion6</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToCorner">
+            <userOffsetX>321.0</userOffsetX>
+            <userOffsetY>-102.0</userOffsetY>
+            <basisDeltaX>ABSOLUTE</basisDeltaX>
+            <deltaX>0.0</deltaX>
+            <maxDeltaX>1.7976931348623157E308</maxDeltaX>
+            <basisDeltaY>ABSOLUTE</basisDeltaY>
+            <deltaY>-54.0</deltaY>
+            <maxDeltaY>1.7976931348623157E308</maxDeltaY>
+            <corner>NORTH</corner>
+            <relativeNodeId>Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::-1</relativeNodeId>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <node id="Imparticion5" sizeCalculated="true" type="Object">
+        <name>Imparticion5</name>
+        <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToCorner">
+            <userOffsetX>0.0</userOffsetX>
+            <userOffsetY>0.0</userOffsetY>
+            <basisDeltaX>ABSOLUTE</basisDeltaX>
+            <deltaX>0.0</deltaX>
+            <maxDeltaX>1.7976931348623157E308</maxDeltaX>
+            <basisDeltaY>ABSOLUTE</basisDeltaY>
+            <deltaY>-54.0</deltaY>
+            <maxDeltaY>1.7976931348623157E308</maxDeltaY>
+            <corner>NORTH</corner>
+            <relativeNodeId>Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::-1</relativeNodeId>
+        </strategy>
+        <hidden>false</hidden>
+    </node>
+    <edge type="BinaryEdge">
+        <source>Grado1</source>
+        <target>Asignatura5</target>
+        <name>PlanDeEstudios</name>
+        <properties>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturas</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>titulaciones</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>PlanDeEstudios</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::WayPoint::0</related0>
+                        <related1>[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <linkValue>[PlanDeEstudios : (asignaturas:Asignatura5, titulaciones:Grado1)]</linkValue>
+    </edge>
+    <edge type="BinaryEdge">
+        <source>Persona1</source>
+        <target>Imparticion6</target>
+        <name>Docencia</name>
+        <properties>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturasdocencia</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>profesor</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Docencia</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::WayPoint::0</related0>
+                        <related1>[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <linkValue>[Docencia : (asignaturasdocencia:Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)], profesor:Persona1)]</linkValue>
+    </edge>
+    <edge type="BinaryEdge">
+        <source>Grado1</source>
+        <target>Asignatura4</target>
+        <name>PlanDeEstudios</name>
+        <properties>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturas</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>titulaciones</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>PlanDeEstudios</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::WayPoint::0</related0>
+                        <related1>[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <linkValue>[PlanDeEstudios : (asignaturas:Asignatura4, titulaciones:Grado1)]</linkValue>
+    </edge>
+    <edge type="BinaryEdge">
+        <source>Persona1</source>
+        <target>Imparticion5</target>
+        <name>Docencia</name>
+        <properties>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturasdocencia</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>profesor</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Docencia</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::WayPoint::0</related0>
+                        <related1>[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <linkValue>[Docencia : (asignaturasdocencia:Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)], profesor:Persona1)]</linkValue>
+    </edge>
+    <edge type="BinaryEdge">
+        <source>Grado1</source>
+        <target>Asignatura1</target>
+        <name>PlanDeEstudios</name>
+        <properties>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturas</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>titulaciones</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>PlanDeEstudios</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::WayPoint::0</related0>
+                        <related1>[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <linkValue>[PlanDeEstudios : (asignaturas:Asignatura1, titulaciones:Grado1)]</linkValue>
+    </edge>
+    <edge type="BinaryEdge">
+        <source>Universidad1</source>
+        <target>Grado1</target>
+        <name>Oferta</name>
+        <properties>
+            <edgeproperty id="[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>titulaciones</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="true" visible="true">
+                <name>universidad</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>-4.0</userOffsetX>
+                    <userOffsetY>18.0</userOffsetY>
+                    <attached>[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Oferta</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::WayPoint::0</related0>
+                        <related1>[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Oferta : (titulaciones:Grado1, universidad:Universidad1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <linkValue>[Oferta : (titulaciones:Grado1, universidad:Universidad1)]</linkValue>
+    </edge>
+    <edge type="BinaryEdge">
+        <source>Grado1</source>
+        <target>Asignatura2</target>
+        <name>PlanDeEstudios</name>
+        <properties>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturas</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>titulaciones</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>PlanDeEstudios</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::WayPoint::0</related0>
+                        <related1>[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <linkValue>[PlanDeEstudios : (asignaturas:Asignatura2, titulaciones:Grado1)]</linkValue>
+    </edge>
+    <edge type="BinaryEdge">
+        <source>Persona1</source>
+        <target>Imparticion3</target>
+        <name>Docencia</name>
+        <properties>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturasdocencia</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>profesor</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Docencia</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::WayPoint::0</related0>
+                        <related1>[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <linkValue>[Docencia : (asignaturasdocencia:Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)], profesor:Persona1)]</linkValue>
+    </edge>
+    <edge type="BinaryEdge">
+        <source>Persona2</source>
+        <target>Imparticion7</target>
+        <name>Docencia</name>
+        <properties>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturasdocencia</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>profesor</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Docencia</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::WayPoint::0</related0>
+                        <related1>[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <linkValue>[Docencia : (asignaturasdocencia:Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)], profesor:Persona2)]</linkValue>
+    </edge>
+    <edge type="BinaryEdge">
+        <source>Persona1</source>
+        <target>Imparticion2</target>
+        <name>Docencia</name>
+        <properties>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturasdocencia</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>profesor</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Docencia</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::WayPoint::0</related0>
+                        <related1>[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <linkValue>[Docencia : (asignaturasdocencia:Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)], profesor:Persona1)]</linkValue>
+    </edge>
+    <edge type="BinaryEdge">
+        <source>Grado1</source>
+        <target>Asignatura3</target>
+        <name>PlanDeEstudios</name>
+        <properties>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturas</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>titulaciones</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>PlanDeEstudios</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::WayPoint::0</related0>
+                        <related1>[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <linkValue>[PlanDeEstudios : (asignaturas:Asignatura3, titulaciones:Grado1)]</linkValue>
+    </edge>
+    <edge type="BinaryEdge">
+        <source>Persona1</source>
+        <target>Imparticion1</target>
+        <name>Docencia</name>
+        <properties>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturasdocencia</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>profesor</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Docencia</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::WayPoint::0</related0>
+                        <related1>[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <linkValue>[Docencia : (asignaturasdocencia:Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)], profesor:Persona1)]</linkValue>
+    </edge>
+    <edge type="NodeEdge">
+        <source>Asignatura5</source>
+        <target>Curso1</target>
+        <name>Imparticion</name>
+        <properties>
+            <edgeproperty id="Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>cursos</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturas</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Imparticion</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::0</related0>
+                        <related1>Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <connectionNode>
+            <edgeproperty id="Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::-1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="false">
+                <name>-1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>0.0</offsetY>
+                    <related length="2">
+                        <related0>Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::0</related0>
+                        <related1>Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <id>-1</id>
+                <specialid>7</specialid>
+                <hidden>true</hidden>
+            </edgeproperty>
+        </connectionNode>
+        <associationClass>
+            <node id="Imparticion7" sizeCalculated="true" type="Object">
+                <name>Imparticion7</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToCorner">
+                    <userOffsetX>-48.0</userOffsetX>
+                    <userOffsetY>54.0</userOffsetY>
+                    <basisDeltaX>ABSOLUTE</basisDeltaX>
+                    <deltaX>0.0</deltaX>
+                    <maxDeltaX>1.7976931348623157E308</maxDeltaX>
+                    <basisDeltaY>ABSOLUTE</basisDeltaY>
+                    <deltaY>-54.0</deltaY>
+                    <maxDeltaY>1.7976931348623157E308</maxDeltaY>
+                    <corner>NORTH</corner>
+                    <relativeNodeId>Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]::WayPoint::-1</relativeNodeId>
+                </strategy>
+                <hidden>false</hidden>
+            </node>
+        </associationClass>
+        <linkValue>Imparticion7 [Imparticion : (asignaturas:Asignatura5, cursos:Curso1)]</linkValue>
+    </edge>
+    <edge type="NodeEdge">
+        <source>Asignatura2</source>
+        <target>Curso1</target>
+        <name>Imparticion</name>
+        <properties>
+            <edgeproperty id="Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>cursos</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturas</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Imparticion</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::0</related0>
+                        <related1>Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <connectionNode>
+            <edgeproperty id="Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::-1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="false">
+                <name>-1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>0.0</offsetY>
+                    <related length="2">
+                        <related0>Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::0</related0>
+                        <related1>Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <id>-1</id>
+                <specialid>7</specialid>
+                <hidden>true</hidden>
+            </edgeproperty>
+        </connectionNode>
+        <associationClass>
+            <node id="Imparticion2" sizeCalculated="true" type="Object">
+                <name>Imparticion2</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToCorner">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <basisDeltaX>ABSOLUTE</basisDeltaX>
+                    <deltaX>0.0</deltaX>
+                    <maxDeltaX>1.7976931348623157E308</maxDeltaX>
+                    <basisDeltaY>ABSOLUTE</basisDeltaY>
+                    <deltaY>-54.0</deltaY>
+                    <maxDeltaY>1.7976931348623157E308</maxDeltaY>
+                    <corner>NORTH</corner>
+                    <relativeNodeId>Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]::WayPoint::-1</relativeNodeId>
+                </strategy>
+                <hidden>false</hidden>
+            </node>
+        </associationClass>
+        <linkValue>Imparticion2 [Imparticion : (cursos:Curso1, asignaturas:Asignatura2)]</linkValue>
+    </edge>
+    <edge type="NodeEdge">
+        <source>Asignatura1</source>
+        <target>Curso1</target>
+        <name>Imparticion</name>
+        <properties>
+            <edgeproperty id="Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>cursos</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturas</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Imparticion</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::0</related0>
+                        <related1>Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <connectionNode>
+            <edgeproperty id="Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::-1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="false">
+                <name>-1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>0.0</offsetY>
+                    <related length="2">
+                        <related0>Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::0</related0>
+                        <related1>Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <id>-1</id>
+                <specialid>7</specialid>
+                <hidden>true</hidden>
+            </edgeproperty>
+        </connectionNode>
+        <associationClass>
+            <node id="Imparticion1" sizeCalculated="true" type="Object">
+                <name>Imparticion1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToCorner">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <basisDeltaX>ABSOLUTE</basisDeltaX>
+                    <deltaX>0.0</deltaX>
+                    <maxDeltaX>1.7976931348623157E308</maxDeltaX>
+                    <basisDeltaY>ABSOLUTE</basisDeltaY>
+                    <deltaY>-54.0</deltaY>
+                    <maxDeltaY>1.7976931348623157E308</maxDeltaY>
+                    <corner>NORTH</corner>
+                    <relativeNodeId>Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]::WayPoint::-1</relativeNodeId>
+                </strategy>
+                <hidden>false</hidden>
+            </node>
+        </associationClass>
+        <linkValue>Imparticion1 [Imparticion : (asignaturas:Asignatura1, cursos:Curso1)]</linkValue>
+    </edge>
+    <edge type="NodeEdge">
+        <source>Asignatura3</source>
+        <target>Curso1</target>
+        <name>Imparticion</name>
+        <properties>
+            <edgeproperty id="Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>cursos</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturas</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Imparticion</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::0</related0>
+                        <related1>Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <connectionNode>
+            <edgeproperty id="Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::-1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="false">
+                <name>-1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>0.0</offsetY>
+                    <related length="2">
+                        <related0>Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::0</related0>
+                        <related1>Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <id>-1</id>
+                <specialid>7</specialid>
+                <hidden>true</hidden>
+            </edgeproperty>
+        </connectionNode>
+        <associationClass>
+            <node id="Imparticion3" sizeCalculated="true" type="Object">
+                <name>Imparticion3</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToCorner">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <basisDeltaX>ABSOLUTE</basisDeltaX>
+                    <deltaX>0.0</deltaX>
+                    <maxDeltaX>1.7976931348623157E308</maxDeltaX>
+                    <basisDeltaY>ABSOLUTE</basisDeltaY>
+                    <deltaY>-54.0</deltaY>
+                    <maxDeltaY>1.7976931348623157E308</maxDeltaY>
+                    <corner>NORTH</corner>
+                    <relativeNodeId>Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]::WayPoint::-1</relativeNodeId>
+                </strategy>
+                <hidden>false</hidden>
+            </node>
+        </associationClass>
+        <linkValue>Imparticion3 [Imparticion : (asignaturas:Asignatura3, cursos:Curso1)]</linkValue>
+    </edge>
+    <edge type="NodeEdge">
+        <source>Asignatura5</source>
+        <target>Curso2</target>
+        <name>Imparticion</name>
+        <properties>
+            <edgeproperty id="Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="true" visible="true">
+                <name>cursos</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>29.0</userOffsetX>
+                    <userOffsetY>23.0</userOffsetY>
+                    <attached>Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturas</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Imparticion</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::0</related0>
+                        <related1>Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <connectionNode>
+            <edgeproperty id="Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::-1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="false">
+                <name>-1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>0.0</offsetY>
+                    <related length="2">
+                        <related0>Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::0</related0>
+                        <related1>Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <id>-1</id>
+                <specialid>7</specialid>
+                <hidden>true</hidden>
+            </edgeproperty>
+        </connectionNode>
+        <associationClass>
+            <node id="Imparticion6" sizeCalculated="true" type="Object">
+                <name>Imparticion6</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToCorner">
+                    <userOffsetX>321.0</userOffsetX>
+                    <userOffsetY>-102.0</userOffsetY>
+                    <basisDeltaX>ABSOLUTE</basisDeltaX>
+                    <deltaX>0.0</deltaX>
+                    <maxDeltaX>1.7976931348623157E308</maxDeltaX>
+                    <basisDeltaY>ABSOLUTE</basisDeltaY>
+                    <deltaY>-54.0</deltaY>
+                    <maxDeltaY>1.7976931348623157E308</maxDeltaY>
+                    <corner>NORTH</corner>
+                    <relativeNodeId>Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]::WayPoint::-1</relativeNodeId>
+                </strategy>
+                <hidden>false</hidden>
+            </node>
+        </associationClass>
+        <linkValue>Imparticion6 [Imparticion : (asignaturas:Asignatura5, cursos:Curso2)]</linkValue>
+    </edge>
+    <edge type="NodeEdge">
+        <source>Asignatura4</source>
+        <target>Curso1</target>
+        <name>Imparticion</name>
+        <properties>
+            <edgeproperty id="Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::target::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::target::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>cursos</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::1</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::source::multiplicity" sizeCalculated="true" type="multiplicity" userDefined="false" visible="true">
+                <name>*</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>BOTTOM</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::source::rolename" sizeCalculated="true" type="rolename" userDefined="false" visible="true">
+                <name>asignaturas</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToAttached">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <attached>Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::0</attached>
+                    <offset_x>8</offset_x>
+                    <offset_y>8</offset_y>
+                    <placement>TOP</placement>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::AssociationName" sizeCalculated="true" type="associationName" userDefined="false" visible="true">
+                <name>Imparticion</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>-10.0</offsetY>
+                    <related length="2">
+                        <related0>Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::0</related0>
+                        <related1>Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </properties>
+        <waypoints>
+            <edgeproperty id="Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::0" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>0</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>0</id>
+                <specialid>1</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+            <edgeproperty id="Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="true">
+                <name>1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyAttachedIntersection">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                </strategy>
+                <id>1</id>
+                <specialid>2</specialid>
+                <hidden>false</hidden>
+            </edgeproperty>
+        </waypoints>
+        <hidden>false</hidden>
+        <connectionNode>
+            <edgeproperty id="Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::-1" sizeCalculated="true" type="WayPoint" userDefined="false" visible="false">
+                <name>-1</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyInBetween">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <offsetX>0.0</offsetX>
+                    <offsetY>0.0</offsetY>
+                    <related length="2">
+                        <related0>Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::0</related0>
+                        <related1>Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::1</related1>
+                    </related>
+                </strategy>
+                <id>-1</id>
+                <specialid>7</specialid>
+                <hidden>true</hidden>
+            </edgeproperty>
+        </connectionNode>
+        <associationClass>
+            <node id="Imparticion5" sizeCalculated="true" type="Object">
+                <name>Imparticion5</name>
+                <strategy type="org.tzi.use.gui.views.diagrams.elements.positioning.StrategyRelativeToCorner">
+                    <userOffsetX>0.0</userOffsetX>
+                    <userOffsetY>0.0</userOffsetY>
+                    <basisDeltaX>ABSOLUTE</basisDeltaX>
+                    <deltaX>0.0</deltaX>
+                    <maxDeltaX>1.7976931348623157E308</maxDeltaX>
+                    <basisDeltaY>ABSOLUTE</basisDeltaY>
+                    <deltaY>-54.0</deltaY>
+                    <maxDeltaY>1.7976931348623157E308</maxDeltaY>
+                    <corner>NORTH</corner>
+                    <relativeNodeId>Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]::WayPoint::-1</relativeNodeId>
+                </strategy>
+                <hidden>false</hidden>
+            </node>
+        </associationClass>
+        <linkValue>Imparticion5 [Imparticion : (asignaturas:Asignatura4, cursos:Curso1)]</linkValue>
+    </edge>
+</diagram_Layout>
